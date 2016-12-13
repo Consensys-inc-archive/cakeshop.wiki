@@ -11,11 +11,17 @@
 
 There are a few ways in which you can run Cakeshop (see the sections below for details on each):
 
-1. **Default mode**: <em>Used when you want Cakeshop to start up an Ethereum node.</em> Running Cakeshop in the Default mode will start up Cakeshop and also start running a regular geth node (on a private/test network).
-2. **'Attach' mode**: <em>Used when you want to attach Cakeshop to an already running Ethereum-like node.</em> Running Cakeshop in 'Attach' mode will initialize Cakeshop but not start it nor start any Ethereum node.  Once Cakeshop initialization is complete you can configure it to use the RPC details of your running node . When you then start Cakeshop it will attach to your node.
-3. **Multi-Instance Set Up**: <em> Used when you want to run Cakeshop on more than one node in your network</em>. Cakeshop is currently designed to work directly with a single Ethereum-like node, however you can set up multiple instances of Cakeshop (each which could either have been started in 'Default' mode or 'Attach' mode) such that each can talk to a different node. 
+   1. **Default mode**: <em>Used when you want Cakeshop to start up an Ethereum node.</em> 
 
-NOTE: you can use the Attach mode or Multi-Instance setup configuration to run Cakeshop on [Quorum](https://github.com/jpmorganchase/quorum) nodes.  See below for connecting Cakeshop to the [7nodes](https://github.com/jpmorganchase/quorum-examples/tree/master/examples/7nodes) network from the quorum-examples repo.
+   Running Cakeshop in the Default mode will start up Cakeshop and also start running a regular geth node (on a private/test network).
+   2. **'Attach' mode**: <em>Used when you want to attach Cakeshop to an already running Ethereum-like node.</em>
+
+   Running Cakeshop in 'Attach' mode will initialize Cakeshop but not start it nor start any Ethereum node.  Once Cakeshop initialization is complete you can configure it to use the RPC details of your running node . When you then start Cakeshop it will attach to your node.
+   3. **Multi-Instance Set Up**: <em> Used when you want to run Cakeshop on more than one node in your network</em>. 
+
+   Cakeshop is currently designed to work directly with a single Ethereum-like node, however you can set up multiple instances of Cakeshop (each which could either have been started in 'Default' mode or 'Attach' mode) such that each can talk to a different node. 
+
+NOTE: you can use the Attach mode and/or Multi-Instance setup configuration to run Cakeshop on [Quorum](https://github.com/jpmorganchase/quorum) nodes.  See below for connecting Cakeshop to the [7nodes](https://github.com/jpmorganchase/quorum-examples/tree/master/examples/7nodes) network from the quorum-examples repo.
 
 #### The below commands assumes you have renamed the WAR file to cakeshop.war
 
@@ -51,33 +57,50 @@ NOTE: you can use the Attach mode or Multi-Instance setup configuration to run C
 
 ###Multi-Instance Setup
 
-Although Cakeshop currently has a one-to-one mapping with the underlying Ethereum-like node that it connects to, it is possible to have multiple Cakeshop instances running on the same machine, each connecting to a different Ethereum-like node. The best way to achieve this is to create separate Cakeshop folders for each node and then attach to each separately.
+Although Cakeshop currently has a one-to-one mapping with the underlying Ethereum-like node that it connects to, it is possible to have multiple Cakeshop instances running on the same machine, each connecting to a different Ethereum-like node. The best way to achieve this is to create separate Cakeshop folders for each node and then attach to each separately. You should also configure the ContractRegistry address as per the below:
+
+> **Cakeshop ContractRegistry contract**
+
+>Cakeshop deploys a ContractRegistry contract upon start up that is used to track those contracts that have been deployed to the chain using Cakeshop or the Cakeshop APIs.  When running a multi-instance setup, you'll want to ensure that each instance of Cakeshop references the same ContractRegistry contract in order that each provides a consistent view within the Contracts Explorer.
+
+>There are two cmd flags that can be set to achieve this:
+
+> * `CAKESHOP_SHARED_CONFIG` (<em>recommended</em>): When this flag is set, Cakeshop will try to load a file called 'shared.properties' and read the ContractRegistry address from it. If the file doesn't exist, Cakeshop will deploy the ContractRegistry contract, create this file and store the address in the file.
+
+> USAGE: `$ CAKESHOP_SHARED_CONFIG="{fileLocation}" java -jar cakeshop.war`
+
+> * `CAKESHOP_REGISTRY_ADDR`: This flag will directly override whatever ContractRegistry address is configured (or not) and run with that address. Using this flag doesn't change any local Cakeshop settings nor save this address to file and so you would have to run with this flag again to use this address again.
+
+> USAGE: `$ CAKESHOP_REGISTRY_ADDR="0xabcdefgh.." java -jar cakeshop.war`
+
 
 1. In terminal window 1 run:
 
     ```
-    cd path/to/cakeshop/node1/
-    $ java -jar cakeshop.war example
+    mkdir myNetwork && cd myNetwork
+    cp path/to/cakeshop/download /myNetwork
+    cd myNetwork
+    mkdir node1 node2
+    cd node1
+    CAKESHOP_SHARED_CONFIG=".." java -jar ../cakeshop.war example
     ```
-2. Navigate to path/to/cakeshop/node1/war and edit **application.properties** per the instructions for [['Attach' Mode|Getting Started#attach-mode]] as described above 
+2. Assuming you want to attach to an existing node, navigate to /myNetwork/node1/ and edit **application.properties** per the instructions for [['Attach' Mode|Getting Started#attach-mode]] as described above 
 
 3. In terminal window 2 run:
     ```
-    cd path/to/cakeshop/node2/war
-    $ java -jar cakeshop.war example
+    cd myNetwork/node2
+    CAKESHOP_SHARED_CONFIG=".." java -jar ../cakeshop.war example
     ```
-4. Navigate to path/to/cakeshop/node2/war and edit **application.properties** per the instructions for [['Attach' Mode|Getting Started#attach-mode]] as described above 
+4. Navigate to myNetwork/node2 and edit **application.properties** per the instructions for [['Attach' Mode|Getting Started#attach-mode]] as described above 
 5. In terminal window 1 run:
 
     ```
-    cd path/to/cakeshop/node1/war
-    $ java -jar cakeshop.war 
+    CAKESHOP_SHARED_CONFIG=".." java -jar ../cakeshop.war
     ```
 6. In terminal window 2 run:
 
     ```
-    cd path/to/cakeshop/node2/war
-    $ java -Dserver.port=8081 -jar cakeshop.war # Cakeshop will now be available on localhost:8081
+    CAKESHOP_SHARED_CONFIG=".." java -Dserver.port=8081 -jar cakeshop.war # Cakeshop will now be available on localhost:8081
     ```
 7. In browser window 1 open http://localhost:**8080**/cakeshop/
 8. In browser window 2 open http://localhost:**8081**/cakeshop/
