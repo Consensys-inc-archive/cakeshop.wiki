@@ -1,5 +1,5 @@
 ***
-Cakeshop comes with a suite of RESTful APIs that make interacting with an Ethereum-type node simple.  The **API** tab provides the full documentation for the APIs that Cakeshop exposes, including example usage and response formats.
+Cakeshop comes with a suite of RESTful APIs that make interacting with an Ethereum-like node simple.  The **API** tab provides the full documentation for the APIs that Cakeshop exposes, including example usage and response formats.
 ***
 
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/api.PNG]]
