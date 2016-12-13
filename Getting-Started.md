@@ -23,7 +23,8 @@ There are a few ways in which you can run Cakeshop (see the sections below for d
 
 NOTE: you can use the Attach mode and/or Multi-Instance setup configuration to run Cakeshop on [Quorum](https://github.com/jpmorganchase/quorum) nodes.  See below for connecting Cakeshop to the [7nodes](https://github.com/jpmorganchase/quorum-examples/tree/master/examples/7nodes) network from the quorum-examples repo.
 
-#### The below commands assumes you have renamed the WAR file to cakeshop.war
+
+#### The below commands assume you have renamed the WAR file to cakeshop.war
 
 ###Default Mode
 1. In a terminal window run:
@@ -112,3 +113,8 @@ To do so:
 
 1. Follow the instructions in the [7nodes](https://github.com/jpmorganchase/quorum-examples/tree/master/examples/7nodes) example to start the 7nodes network (running vagrant up, init.sh, start.sh etc.)
 2. Follow the instructions listed under the 'Attach' mode as described above, using the `rpcport` of the node you want to explore as found in the 7nodes [start.sh](https://github.com/jpmorganchase/quorum-examples/blob/master/examples/7nodes/start.sh) file.
+
+###Confirming Cakeshop Start Up
+In all cases, Cakeshop will be running once you see the below image, which shows the Cakeshop build and url that you can access that instance of Cakeshop on:
+
+[[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/happylion.png]]
