@@ -8,13 +8,19 @@ As expected, the editor is where you write your Solidity Contracts.  You can cre
 > NOTE: Solidity contracts are currently saved in the browser's local cache.  It is not guaranteed that they will be accessible if you upgrade to a new version of Cakeshop or clear out your browser cache.  You should continue to use standard version management software for your contracts and use Cakeshop primarily as a rapid development environment.
 
 ##Contract Manager
+
+The Contract Manager panel allows you to deploy contracts, send transactions, view compiler and debug info, access a library of pre-deployed sample contracts and set various Contract Editor settings.
+
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/sandbox-menu.png]]
+
 
 ###Transactions Panel
 
 <em>The Transactions Panel allows you to deploy your contract files to your network, make calls to contracts and send Transactions to contracts.</em>
 
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/sandbox-transaction-panel.png]]
+
+***
 
 #### Deploying Contracts
 
@@ -25,6 +31,8 @@ To deploy a contract to the network, select the relevant file in the editor and 
 **private for**: For Quorum nodes, specify the constellation public key(s) of the counterparties you would like the contract to be private for.
 
 > Note: When switching between contract files on the Contract Editor, the 'Or Deploy From Editor' dropdown will be updated to the contract file that is currently in focus.  Wait until the refresh icon (circular arrows) disappears before selecting your contract from the dropdown.  The dropdown will be populated with all of the contracts defined in the given contract file.
+
+***
 
 #### Transacting with Contracts
 To send a Transaction to a contract, first choose the contract you are interested in.  You can:
@@ -39,6 +47,7 @@ Once selected, the Contract's methods will be displayed, indicating whether they
 
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/sanbox-transact.png]]
 
+***
 
 ####Paper Tape
 <em>View the audit trail of transactions sent to a given contract</em>
