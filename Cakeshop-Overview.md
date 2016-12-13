@@ -1,6 +1,6 @@
 Cakeshop is a set of tools and APIs for working with an Ethereum-based blockchain, packaged as a Java web application archive (WAR) that can be dropped into any application server and gets you up and running in under 60 seconds.
 
-Cakeshop can either start up a geth node, which you can then interact with using the Cakeshop front-end, or it can be connected to an Ethereum-like node that you already have running.  A given Cakeshop instance connects with one node on the blockchain network you connect to.
+Cakeshop can either start up a geth node, which you can then interact with using the Cakeshop front-end, or it can be connected to an Ethereum-like node, such as [Quorum](https://github.com/jpmorganchase/quorum), that you already have running.  A given Cakeshop instance connects with one node on the blockchain network you connect to.
 
 Out of the box you get:
 * Fully functioning **Ethereum node** (via geth)
