@@ -41,11 +41,12 @@ To send a Transaction to a contract, first choose the contract you are intereste
 
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/sandbox-choose2.png]]
 
-Once selected, the Contract's methods will be displayed, indicating whether they can be called or transacted with.
-* **From Address**: choose the Ethereum account to make the call/send the Transaction from
-* **Private For**: For Quorum nodes, specify the constellation public key(s) of the counterparties you would like the Transaction to be private for.
+Once a contract has been selected, its methods will be displayed in the **Transact** widget, indicating whether they can be called or transacted with:
 
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/sanbox-transact.png]]
+
+* **From Address**: choose the Ethereum account to make the call/send the Transaction from
+* **Private For**: For Quorum nodes, specify the constellation public key(s) of the counterparties you would like the Transaction to be private for.
 
 ***
 
