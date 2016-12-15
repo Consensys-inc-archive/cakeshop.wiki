@@ -4,7 +4,7 @@ Cakeshop is a webapp that makes Ethereum Smart Contract & Distributed App develo
 
 This wiki serves as the **Cakeshop User Guide**.
 
-[[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/console.png]]
+[[https://github.com/jpmorganchase/cakeshop/blob/master/docs/images/screenshot.png]]
 
 ## Key Features
 
