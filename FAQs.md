@@ -4,6 +4,7 @@
 * [How do I run Cakeshop on any Ethereum build or on my private Ethereum network?](#faq4)
 * [How do I run Cakeshop on many nodes?](#faq5)
 * [How do I save the solidity files that I have written in the Sandbox?](#faq6)
+* [What is an 'Ethereum-like' ledger/node?](#faq7)
 
 ***
 
@@ -24,3 +25,8 @@ See the [[Multi-Instance Setup|Getting Started#multi-instance-setup]] instructio
 
 ### <a name="faq6"></a> How do I save the solidity files that I have written in the Sandbox?
 You can't explicitly save these files at the moment, but they are auto-saved to your browser cache. For this reason, you shouldn't use Cakeshop as your version management system and you should definitely ensure you save them in a proper VCS outside of Cakeshop.
+
+### <a name="faq7"></a> What is an 'Ethereum-like' ledger/node?
+An 'Ethereum-like' ledger/node is one that uses the Ethereum JSON RPC API. The Ethereum clients and [Quorum](https://github.com/jpmorganchase/quorumhttps://github.com/jpmorganchase/quorum) are examples.
+
+<em>Note that if an Ethereum-forked ledger forks too far away from base Ethereum then there may be some issues with using Cakeshop on top of it.</em>
