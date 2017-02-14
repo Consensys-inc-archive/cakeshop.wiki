@@ -112,7 +112,7 @@ You can use the 'Attach' mode to use Cakeshop to explore the quorum-examples [7n
 To do so:
 
 1. Follow the instructions in the [7nodes](https://github.com/jpmorganchase/quorum-examples/tree/master/examples/7nodes) example to start the 7nodes network (running vagrant up, init.sh, start.sh etc.)
-2. Follow the instructions listed under the 'Attach' mode as described above, using the `rpcport` of the node you want to explore as found in the 7nodes [start.sh](https://github.com/jpmorganchase/quorum-examples/blob/master/examples/7nodes/start.sh) file.
+2. Follow the instructions listed under the [Attach](https://github.com/jpmorganchase/cakeshop/wiki/Getting-Started#attach-mode) mode as described above, using the `rpcport` of the node you want to explore as found in the 7nodes [start.sh](https://github.com/jpmorganchase/quorum-examples/blob/master/examples/7nodes/start.sh) file. Equally, follow the [Multi-Instance](https://github.com/jpmorganchase/cakeshop/wiki/Getting-Started/_edit#multi-instance-setup) setup to attach to more than one of the Quorum nodes.
 
 ###Confirming Cakeshop Start Up
 In all cases, Cakeshop will be running once you see the below image, which shows the Cakeshop build and url that you can access that instance of Cakeshop on:
