@@ -9,7 +9,7 @@
 ### Requirements
 * Java 7+
 
-There are a few ways in which you can run Cakeshop (see the sections below for details on each):
+There are a few ways in which you can run Cakeshop (see the sections below for details on each, as well as [this](https://github.com/jpmorganchase/cakeshop/blob/master/docs/configuration.md#geth) page):
 
    1. **Default mode**: <em>Used when you want Cakeshop to start up an Ethereum node.</em> 
 
