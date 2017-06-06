@@ -17,7 +17,7 @@ There are a few ways in which you can run Cakeshop (see the sections below for d
 
    2. **'Attach/Unmanaged' mode**: <em>Used when you want to attach Cakeshop to an already running Ethereum-like node.</em>
 
-   Running Cakeshop in 'Attach' mode will initialize Cakeshop but not start it nor start any Ethereum node.  Once Cakeshop initialization is complete you can configure it to use the RPC details of your running node . When you then start Cakeshop it will attach to your node. 
+   Running Cakeshop in 'Attach' a.k.a 'unmanaged' mode will initialize Cakeshop but not start it nor start any Ethereum node.  Once Cakeshop initialization is complete you can configure it to use the RPC details of your running node . When you then start Cakeshop it will attach to your node. 
 
 NOTE: if different parties on the network are using Cakeshop to deploy contracts to the network then they need to ensure they are using the same ContractRegistry address.  See details below for setting up the ContractRegistry address in this case.
 
