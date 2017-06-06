@@ -4,14 +4,14 @@ The Sandbox is made up of the **Contract Editor** and the **Sandbox Console**.
 
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/sandbox-main.png]]
 
-##Contract Editor
+## Contract Editor
 As expected, the editor is where you write your Solidity Contracts.  You can create new .sol files and view .sol files that are stored in the Cakeshop contract library.
 
 > NOTE: Solidity contracts are currently saved in the browser's local cache.  It is not guaranteed that they will be accessible if you upgrade to a new version of Cakeshop or clear out your browser cache.  You should continue to use standard version management software for your contracts and use Cakeshop primarily as a rapid development environment.
 
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/sandbox-editor.PNG]]
 
-##Sandbox Console
+## Sandbox Console
 
 The Sandbox Console provides the ability to deploy contracts, send transactions, view compiler and debug info, access a library of pre-deployed sample contracts and set various Contract Editor settings.
 
@@ -25,7 +25,7 @@ It contains:
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/sandbox-menu.png]]
 
 
-###Transaction Playground
+### Transaction Playground
 
 <em>The Transaction Playground allows you to deploy your contract code to your network, make calls to contracts and send Transactions to contracts.</em>
 
@@ -61,7 +61,7 @@ Once a contract has been selected, its methods will be displayed in the **Transa
 
 ***
 
-####Paper Tape
+#### Paper Tape
 <em>View the audit trail of transactions sent to a given contract</em>
 
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/sandbox-paper-tape.png]]
