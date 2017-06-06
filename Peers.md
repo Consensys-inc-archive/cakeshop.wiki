@@ -2,8 +2,9 @@
 The **Peers** tab allows you to view peers on the network and connect to other peers.
 ***
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/peers.PNG]]
-##Widgets & Functionality
-###'Add Peer' widget
+## Widgets & Functionality
+
+### 'Add Peer' widget
 <em> Provides ability to connect to other peers</em>
 
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/add-peer-widget.png]]
@@ -12,14 +13,14 @@ The **Peers** tab allows you to view peers on the network and connect to other p
 
 ***
 
-###'Peer List' widget
+### 'Peer List' widget
 <em> Shows the list of peers that this node is connected to, including their enode urls and ethereum build versions.</em>
 
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/peer-list-widget.png]]
 
 ***
 
-###'Peer Neighborhood' widget
+### 'Peer Neighborhood' widget
 <em> Shows the list of peers on the same subnet as this node.</em>
 
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/peer-neighborhood-widget.png]]
