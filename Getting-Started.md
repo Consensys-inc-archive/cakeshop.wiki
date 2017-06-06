@@ -1,4 +1,4 @@
-##Getting Cakeshop
+## Getting Cakeshop
 
 * [Download](https://github.com/jpmorganchase/cakeshop/releases) the latest WAR file
 * Save WAR file in a folder of your choice
@@ -6,7 +6,7 @@
 
 ## Running Cakeshop:
 
-###Requirements
+### Requirements
 * Java 7+
 
 There are a few ways in which you can run Cakeshop (see the sections below for details on each):
@@ -26,7 +26,7 @@ NOTE: you can use the Attach mode and/or Multi-Instance setup configuration to r
 
 #### The below commands assume you have renamed the WAR file to cakeshop.war
 
-###Default Mode
+### Default Mode
 1. In a terminal window run:
 
     ```
@@ -36,7 +36,7 @@ NOTE: you can use the Attach mode and/or Multi-Instance setup configuration to r
 
 2. Open **http://localhost:8080/cakeshop/** in your browser (Firefox/Chrome supported)
 
-###Attach Mode
+### Attach Mode
 1. In a terminal window run:
 
     ```
@@ -56,11 +56,11 @@ NOTE: you can use the Attach mode and/or Multi-Instance setup configuration to r
     ```
 5. Open **http://localhost:8080/cakeshop/** in your browser (Firefox/Chrome supported)
 
-###Multi-Instance Setup
+### Multi-Instance Setup
 
 Although Cakeshop currently has a one-to-one mapping with the underlying Ethereum-like node that it connects to, it is possible to have multiple Cakeshop instances running on the same machine, each connecting to a different Ethereum-like node. The best way to achieve this is to create separate Cakeshop folders for each node and then attach to each separately. You should also configure the ContractRegistry address as per the below:
 
-> **Cakeshop ContractRegistry contract**
+> ** Cakeshop ContractRegistry contract**
 
 >Cakeshop deploys a ContractRegistry contract upon start up that is used to track those contracts that have been deployed to the chain using Cakeshop or the Cakeshop APIs.  When running a multi-instance setup, you'll want to ensure that each instance of Cakeshop references the same ContractRegistry contract in order that each provides a consistent view within the Contracts Explorer.
 
@@ -114,7 +114,7 @@ To do so:
 1. Follow the instructions in the [7nodes](https://github.com/jpmorganchase/quorum-examples/tree/master/examples/7nodes) example to start the 7nodes network (running vagrant up, init.sh, start.sh etc.)
 2. Follow the instructions listed under the [Attach](https://github.com/jpmorganchase/cakeshop/wiki/Getting-Started#attach-mode) mode as described above, using the `rpcport` of the node you want to explore as found in the 7nodes [start.sh](https://github.com/jpmorganchase/quorum-examples/blob/master/examples/7nodes/start.sh) file. Equally, follow the [Multi-Instance](https://github.com/jpmorganchase/cakeshop/wiki/Getting-Started/_edit#multi-instance-setup) setup to attach to more than one of the Quorum nodes.
 
-###Confirming Cakeshop Start Up
+### Confirming Cakeshop Start Up
 In all cases, Cakeshop will be running once you see the below image, which shows the Cakeshop build and url that you can access that instance of Cakeshop on:
 
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/happylion.png]]
