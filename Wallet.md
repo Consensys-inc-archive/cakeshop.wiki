@@ -4,8 +4,9 @@ The **Wallet** tab lists the accounts set up on the node, as well as their Ether
 
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/wallet.PNG]]
 
-##Widgets & Functionality
-###'Accounts' widget
+## Widgets & Functionality
+
+### 'Accounts' widget
 <em> Shows the list of accounts for the node</em>
 
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/accounts-widget.png]]
