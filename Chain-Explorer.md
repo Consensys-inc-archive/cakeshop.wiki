@@ -5,7 +5,7 @@ The **Chain Explorer** is where you can find and explore the details of Transact
 
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/explorer.png]]
 
-##Widgets & Functionality
+## Widgets & Functionality
 ### 'Block' widget
 <em>Shows the details of the currently selected block.</em>
 
