@@ -4,7 +4,7 @@ The **Contracts** explorer lets you see the contracts that have been deployed to
 
 [[https://github.com/jpmorganchase/cakeshop-docs/blob/master/images/contracts.png]]
 
-##Widgets & Functionality
+## Widgets & Functionality
 ### 'Deployed Contract List' widget
 <em>Shows the list of contracts that have been deployed to your chain using Cakeshop or the Cakeshop APIs.</em>
 
